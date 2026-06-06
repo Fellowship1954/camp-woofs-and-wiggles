@@ -1,0 +1,399 @@
+.nav-link:link{
+    font-family: "Grandstander", cursive;
+    color: #000000;
+    font-size: 25px;
+    font-weight: 300;
+}
+
+.nav-link:visited{
+    color: #ffffff;
+    font-weight: bolder;
+}
+
+.nav-link:hover{
+    color: #8b5e3c;
+}
+
+.logo {
+    width: 200px;
+}
+
+.bg-custom{
+    background-color: #c49a6c;
+}
+
+.footer{
+    background-color: #8b5e3c;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+}
+
+.bi{
+    color: #ffffff;
+    font-size: large;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+h1 {
+    font-family: "Grandstander", cursive;
+    font-size: 40px;
+    font-weight: 800;
+    color: #000000;
+    background-color: #9Ca9b0;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+h3{
+    font-weight: 800;
+    color: #ffffff;
+    font-family: "Roboto", sans-serif;
+    font-size: 25px;
+    text-align: center;
+}
+
+h5 {
+    font-weight: 800;
+    color: #ffffff;
+    font-family: "Roboto", sans-serif;
+    font-size: 25px;
+    text-align: center;
+}
+
+/* Quick fix for your custom (invalid) tags: make them block-level so text-align works */
+h4, h6 {
+    display: block;
+    width: 100%;
+    font-weight: 850;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+}
+
+/* preserve original colors/alignment */
+h7 { color: #ffffff; text-align: center; } /* adjust as needed */
+h6 { color: #fbd3df; text-align: center; }
+h4 { color: #fbd3df; text-align: center; }
+
+.nav-link.active {
+  position: relative;
+  font-size: 30px;
+  font-weight: bold; 
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: #8b5e3c; 
+}
+
+/* Make carousel images uniform */
+.carousel,
+.carousel-inner,
+.carousel-item { 
+  /* optional: keep the carousel container a fixed height */
+  height: 420px; /* adjust to desired height (px or vh) */
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* or 'contain' if you prefer to see whole image */
+  object-position: center;
+  display: block;
+}
+
+.p {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 320;
+    color: #000000;
+    text-align: left;
+}
+
+/* ensure footer background reaches bottom of viewport when content is short */
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* the main content area grows to push footer to the bottom */
+.page-content {
+    flex: 1 0 auto;
+}
+
+/* make sure footer spans full width */
+.footer {
+    width: 100%;
+}
+
+.contactinfo {
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.contactcontent {
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.btn {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    background-color: #c49a6c;
+    border: none;
+}
+
+.containerstyle {
+    
+    background-color: #fbd3df;
+}
+
+.form-label {
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.form-control {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: #000000;
+    background-color: #ffffff;
+}
+
+.homepagecontent {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: #000000;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.homepagestyle {
+    background-color: #fbd3df;
+}
+
+.copyright {
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    color: #ffffff;
+    text-align: center;
+
+}
+
+.aboutpagecontent {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: #000000;
+    text-align: left;
+    margin-top: 20px;
+    margin-bottom: 20px;            
+}
+
+/* center about page image */
+.aboutpageimage {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.aboutpagestyle {
+    font-family: "Grandstander", cursive;
+    font-size: 40px;
+    font-weight: 800;
+    color: #000000;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.aboutbodycontent {
+    background-color: #fbd3df;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.aboutstatement {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 450px;
+    color: #8b5e3c;
+    text-align: left;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.aboutserviceslist {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: #000000;
+    text-align: left;              
+}
+
+
+.aboutbodycontent .row {
+  align-items: center;      
+  min-height: 420px;  
+  display: flex;      
+}
+
+.carousel-caption {
+  position: absolute;
+  top: 0;
+  bottom: auto;
+  left: 0;
+  right: 0;
+  padding: 1rem;
+  background: rgba(196, 154, 108, 0.6); /* optional for readability */
+  text-align: center;
+}
+.carousel-caption h5 {
+  color: #000000;
+  font-family: "Roboto", sans-serif;
+  
+  margin: 0.5rem 0;
+
+}
+.carousel-caption p {
+  color: #000000;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  margin: 0.5rem 0;
+}
+
+.carousel-item img {
+  height: 500px; /* or use vh units like 60vh */
+  object-fit: cover;
+}
+
+.carousel-control-prev-icon {
+  background-color: #8b5e3c;
+  border-radius: 50%;
+  padding: 20px;
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='black' viewBox='0 0 8 8'%3E%3Cpath d='M5 0L1 4l4 4V0z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 50% 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-control-next-icon {
+  background-color: #8b5e3c;
+  border-radius: 50%;
+  padding: 15px;
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='black' viewBox='0 0 8 8'%3E%3Cpath d='M3 0v8l4-4-4-4z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 50% 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.carousel-indicators button {
+  background-color: #ffffff; /* default color */
+}
+
+.carousel-indicators .active {
+  background-color: #fbd3df; /* active color */
+}
+
+/* services section background + rounded card look */
+.servicespagestyle {
+  background-color: rgba(251, 211, 223, 0.3); /* change to any hex you want */
+  padding: 1rem 1.25rem;
+  border-radius: 10px;
+}
+
+/* border + consistent size for service images */
+.servicespageimage {
+  width: 100%;
+  height: 400px;           /* keep images same height */
+  object-fit: cover;       /* crop to fill */
+  object-position: center;
+  display: block;
+  border: 4px solid #fbd3df; /* change color/thickness as needed */
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+/* optional: highlighted container for the Day Camp text */
+.daycampcontainer {
+  background-color: #fbd3df; /* subtle tint behind the text */
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.daycampbox {
+  background-color: rgba(236,174,88,0.5);    /* subtle background (optional) */
+  padding: 1rem;                /* space inside the border */
+  border-radius: 8px;           /* rounded corners */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.06); /* optional lift */
+  font-family: "Roboto", sans-serif;
+    font-size: 18px;
+}
+
+.serviceslist {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: #000000;
+    text-align: left;              
+}
+
+.servicespagecontent {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: #000000;
+    text-align: left;              
+}
+
+.servicehours {
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+ul {
+  box-sizing: border-box;
+}
